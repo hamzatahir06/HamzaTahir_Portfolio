@@ -10,7 +10,7 @@ import {
 } from 'framer-motion'
 import { ArrowUpRight, ChevronDown, Inbox, Mic, ScanSearch } from 'lucide-react'
 import { GithubIcon } from './brand-icons'
-import { EASE } from '@/lib/motion'
+import { EASE } from '@/lib/utils'
 import { cn } from '@/lib/utils'
 import { Pill } from './ui/pill'
 import { ScrollStack } from './scroll-stack'
@@ -206,12 +206,12 @@ function DemoButton({ href }: { href: string }) {
       transition={{ type: 'spring', stiffness: 300, damping: 15 }}
       className="velvet-green inline-flex h-10 items-center gap-2 rounded-full px-5 text-sm font-bold tracking-wide"
     >
-      <span className="relative flex h-2 w-2" aria-hidden="true">
-        <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-200/70" />
-        <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-200" />
+      <span className="relative flex size-2" aria-hidden="true">
+        <span className="absolute inline-flex size-full animate-ping rounded-full bg-emerald-200/70" />
+        <span className="relative inline-flex size-2 rounded-full bg-emerald-200" />
       </span>
       Live demo
-      <ArrowUpRight className="h-4 w-4" />
+      <ArrowUpRight className="size-4" />
     </motion.a>
   )
 }
@@ -228,12 +228,12 @@ function ProjectCard({ project }: { project: Project }) {
       transition={{ duration: 0.6, ease: EASE }}
       className="surface-purple group relative overflow-hidden rounded-3xl border border-border shadow-2xl shadow-black/50 transition-colors hover:border-primary/50"
     >
-      <div className="pointer-events-none absolute -right-20 -top-20 h-56 w-56 rounded-full bg-primary/10 blur-3xl opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
+      <div className="pointer-events-none absolute -right-20 -top-20 size-56 rounded-full bg-primary/10 blur-3xl opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
 
       <div className="relative p-6 sm:p-8">
         <div className="flex items-start justify-between gap-4">
-          <span className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-primary/10 text-primary">
-            <Icon className="h-6 w-6" />
+          <span className="grid size-12 shrink-0 place-items-center rounded-2xl bg-primary/10 text-primary">
+            <Icon className="size-6" />
           </span>
           <span className="rounded-full border border-border px-3 py-1 font-mono text-[11px] uppercase tracking-wider text-muted-foreground">
             Workflow System
@@ -262,9 +262,9 @@ function ProjectCard({ project }: { project: Project }) {
             rel="noopener noreferrer"
             className="inline-flex h-10 items-center gap-2 rounded-full bg-primary px-4 text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-90"
           >
-            <GithubIcon className="h-4 w-4" />
+            <GithubIcon className="size-4" />
             View on GitHub
-            <ArrowUpRight className="h-4 w-4" />
+            <ArrowUpRight className="size-4" />
           </a>
           <button
             onClick={() => setOpen((v) => !v)}
@@ -274,7 +274,7 @@ function ProjectCard({ project }: { project: Project }) {
             {open ? 'Hide details' : 'Read the breakdown'}
             <ChevronDown
               className={cn(
-                'h-4 w-4 transition-transform',
+                'size-4 transition-transform',
                 open && 'rotate-180',
               )}
             />
@@ -334,7 +334,7 @@ export function Projects() {
           rel="noopener noreferrer"
           className="inline-flex shrink-0 items-center gap-2 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
         >
-          <GithubIcon className="h-4 w-4" />
+          <GithubIcon className="size-4" />
           All repositories
         </a>
       </div>

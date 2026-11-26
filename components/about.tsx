@@ -62,8 +62,8 @@ export function About() {
           {principles.map((p, i) => (
             <Reveal key={p.title} delay={i}>
               <Card className="p-5">
-                <span className="grid h-10 w-10 place-items-center rounded-xl bg-primary/10 text-primary transition-colors group-hover:bg-primary/20">
-                  <p.icon className="h-5 w-5" />
+                <span className="grid size-10 place-items-center rounded-xl bg-primary/10 text-primary transition-colors group-hover:bg-primary/20">
+                  <p.icon className="size-5" />
                 </span>
                 <h3 className="mt-4 text-sm font-semibold text-foreground">
                   {p.title}

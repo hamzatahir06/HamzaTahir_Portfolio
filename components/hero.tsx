@@ -2,7 +2,7 @@
 
 import { motion } from 'framer-motion'
 import { ArrowRight, Sparkles } from 'lucide-react'
-import { EASE } from '@/lib/motion'
+import { EASE } from '@/lib/utils'
 import { scrollToId } from '@/lib/utils'
 import { GithubIcon } from './brand-icons'
 
@@ -16,10 +16,10 @@ export function Hero() {
   return (
     <section
       id="home"
-      className="relative flex min-h-[100svh] items-center overflow-hidden pt-16"
+      className="relative flex min-h-svh items-center overflow-hidden pt-16"
     >
       <div className="pointer-events-none absolute inset-0 bg-grid mask-fade-b opacity-40" />
-      <div className="pointer-events-none absolute left-1/2 top-24 h-[420px] w-[420px] -translate-x-1/2 rounded-full bg-primary/15 blur-[120px]" />
+      <div className="pointer-events-none absolute left-1/2 top-24 size-[420px] -translate-x-1/2 rounded-full bg-primary/15 blur-[120px]" />
 
       <div className="relative mx-auto w-full max-w-6xl px-5 sm:px-8">
         <motion.div
@@ -28,7 +28,7 @@ export function Hero() {
           transition={{ duration: 0.6, ease: EASE }}
           className="inline-flex items-center gap-2 rounded-full border border-border bg-secondary/50 px-4 py-1.5 text-xs text-muted-foreground backdrop-blur"
         >
-          <Sparkles className="h-3.5 w-3.5 text-primary" />
+          <Sparkles className="size-3.5 text-primary" />
           Agentic AI · Automation · LLM Systems
         </motion.div>
 
@@ -64,7 +64,7 @@ export function Hero() {
             className="group inline-flex items-center justify-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-medium text-primary-foreground transition-all hover:opacity-90 glow-ring"
           >
             View Projects
-            <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+            <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" />
           </button>
           <a
             href="https://github.com/hamzatahir06"
@@ -72,7 +72,7 @@ export function Hero() {
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center gap-2 rounded-full border border-border bg-secondary/40 px-6 py-3 text-sm font-medium text-foreground transition-colors hover:bg-secondary"
           >
-            <GithubIcon className="h-4 w-4" />
+            <GithubIcon className="size-4" />
             GitHub
           </a>
         </motion.div>

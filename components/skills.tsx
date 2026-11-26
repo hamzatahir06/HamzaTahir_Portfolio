@@ -62,8 +62,8 @@ export function Skills() {
           <Reveal key={group.title} delay={i}>
             <Card>
               <div className="flex items-center gap-3">
-                <span className="grid h-10 w-10 place-items-center rounded-xl bg-secondary text-primary">
-                  <group.icon className="h-5 w-5" />
+                <span className="grid size-10 place-items-center rounded-xl bg-secondary text-primary">
+                  <group.icon className="size-5" />
                 </span>
                 <h3 className="text-sm font-semibold text-foreground">
                   {group.title}

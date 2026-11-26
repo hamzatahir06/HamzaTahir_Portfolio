@@ -10,7 +10,7 @@ import {
   TrendingUp,
   Workflow,
 } from 'lucide-react'
-import { EASE } from '@/lib/motion'
+import { EASE } from '@/lib/utils'
 import { cn } from '@/lib/utils'
 import { SectionHeading } from './section-heading'
 import { Section } from './section'
@@ -86,13 +86,13 @@ export function TechGraph() {
               >
                 <span
                   className={cn(
-                    'grid h-11 w-11 shrink-0 place-items-center rounded-xl transition-colors',
+                    'grid size-11 shrink-0 place-items-center rounded-xl transition-colors',
                     active === i
                       ? 'bg-primary text-primary-foreground'
                       : 'bg-secondary text-primary',
                   )}
                 >
-                  <node.icon className="h-5 w-5" />
+                  <node.icon className="size-5" />
                 </span>
                 <span className="min-w-0">
                   <span className="block text-sm font-semibold text-foreground">
@@ -107,7 +107,7 @@ export function TechGraph() {
                 <div className="flex justify-center py-1">
                   <ArrowDown
                     className={cn(
-                      'h-4 w-4 transition-colors',
+                      'size-4 transition-colors',
                       active === i || active === i + 1
                         ? 'text-primary'
                         : 'text-muted-foreground/40',
@@ -121,7 +121,7 @@ export function TechGraph() {
 
         {/* Detail panel */}
         <div className="relative overflow-hidden rounded-3xl border border-border bg-card/60 p-8 sm:p-10">
-          <div className="pointer-events-none absolute -right-16 -top-16 h-48 w-48 rounded-full bg-primary/10 blur-3xl" />
+          <div className="pointer-events-none absolute -right-16 -top-16 size-48 rounded-full bg-primary/10 blur-3xl" />
           <motion.div
             key={active}
             initial={{ opacity: 0, y: 12 }}

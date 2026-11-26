@@ -62,7 +62,7 @@ export function Navbar() {
           onClick={() => go('home')}
           className="flex items-center gap-2 text-sm font-semibold tracking-tight"
         >
-          <span className="grid h-7 w-7 place-items-center rounded-md bg-primary font-mono text-xs text-primary-foreground">
+          <span className="grid size-7 place-items-center rounded-md bg-primary font-mono text-xs text-primary-foreground">
             HT
           </span>
           <span className="hidden sm:inline">Hamza Tahir</span>
@@ -103,9 +103,9 @@ export function Navbar() {
         <button
           aria-label="Toggle menu"
           onClick={() => setOpen((v) => !v)}
-          className="grid h-10 w-10 place-items-center rounded-lg border border-border text-foreground md:hidden"
+          className="grid size-10 place-items-center rounded-lg border border-border text-foreground md:hidden"
         >
-          {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+          {open ? <X className="size-5" /> : <Menu className="size-5" />}
         </button>
       </nav>
 

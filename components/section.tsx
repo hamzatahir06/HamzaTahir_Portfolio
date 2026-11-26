@@ -14,7 +14,7 @@ export function Section({
   return (
     <section id={id} className="relative scroll-mt-16 py-12 sm:py-16">
       {divider && (
-        <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-border to-transparent" />
+        <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-linear-to-r from-transparent via-border to-transparent" />
       )}
       <div className="mx-auto max-w-6xl px-5 sm:px-8">{children}</div>
     </section>
