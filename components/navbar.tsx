@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useState } from 'react'
-import { AnimatePresence, motion } from 'framer-motion'
+import { AnimatePresence, motion, useScroll } from 'framer-motion'
 import { Menu, X } from 'lucide-react'
 import { cn, scrollToId } from '@/lib/utils'
 
@@ -16,6 +16,7 @@ export function Navbar() {
   const [scrolled, setScrolled] = useState(false)
   const [active, setActive] = useState('home')
   const [open, setOpen] = useState(false)
+  const { scrollYProgress } = useScroll()
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 12)
@@ -138,6 +139,11 @@ export function Navbar() {
           </motion.div>
         )}
       </AnimatePresence>
+
+      <motion.div
+        style={{ scaleX: scrollYProgress }}
+        className="absolute inset-x-0 bottom-0 h-px origin-left bg-linear-to-r from-violet-500 via-fuchsia-400 to-violet-500"
+      />
     </header>
   )
 }

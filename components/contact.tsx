@@ -6,7 +6,7 @@ import { Section } from './section'
 
 /* Each entry carries its platform's real brand colours: `tile` is the badge
    background, `tint` the glow the card picks up. */
-const socials = [
+export const socials = [
   {
     icon: GithubIcon,
     label: 'GitHub',
